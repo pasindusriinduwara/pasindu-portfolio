@@ -15,6 +15,7 @@ export interface Project {
   summary: string;
   tools: string[];
   github?: string;
+  backendGithub?: string;
   live?: string;
   highlights?: string[];
 }
@@ -58,6 +59,8 @@ export interface CategorizedStack {
   backend: string[];
   databases: string[];
   tools: string[];
+  deployment?: string[];
+  testing?: string[];
 }
 
 export interface PortfolioData {
@@ -67,6 +70,7 @@ export interface PortfolioData {
   categorizedStack?: CategorizedStack;
   projects: Project[];
   education: Education[];
+  credentials?: { title: string; details: string }[];
 }
 
 export interface PortfolioStats {

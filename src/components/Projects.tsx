@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { usePortfolio } from "@/context/PortfolioContext";
-import { ArrowUpRight, CheckCircle2, Code2 } from "lucide-react";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { GithubIcon } from "@/components/Icons";
 
 export default function Projects() {
@@ -59,7 +59,7 @@ export default function Projects() {
                       className="font-mono text-xs font-medium tracking-wide"
                       style={{ color: isSelected ? p.color : "rgba(240,240,245,0.4)" }}
                     >
-                      {p.type} · {p.year}
+                      {p.type}{p.year && ` · ${p.year}`}
                     </div>
                   </div>
                 </button>
@@ -88,14 +88,14 @@ export default function Projects() {
                       className="font-mono text-xs font-semibold tracking-wider uppercase"
                       style={{ color: proj.color }}
                     >
-                      {proj.type} · {proj.year}
+                      {proj.type}{proj.year && ` · ${proj.year}`}
                     </span>
                   </div>
                 </div>
 
                 {/* Live / Code badge */}
                 <span className="px-3 py-1 rounded-full text-xs font-mono bg-white/5 border border-white/10 text-zinc-300">
-                  Production Ready
+                  Selected Project
                 </span>
               </div>
 
@@ -172,21 +172,22 @@ export default function Projects() {
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs text-zinc-300 bg-white/5 border border-white/10 hover:text-white hover:border-white/25 transition-all"
                 >
                   <GithubIcon className="w-3.5 h-3.5" />
-                  <span>View Source</span>
+                  <span>{proj.backendGithub ? "Frontend Source" : "View Source"}</span>
                 </a>
               )}
 
-              <a
-                href={`/api/projects?q=${encodeURIComponent(proj.name)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-hover
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs text-zinc-400 bg-white/[0.02] border border-white/5 hover:text-indigo-400 hover:border-indigo-500/20 transition-all ml-auto"
-                title="Query backend JSON API"
-              >
-                <Code2 className="w-3.5 h-3.5" />
-                <span className="hidden sm:inline">JSON API</span>
-              </a>
+              {proj.backendGithub && (
+                <a
+                  href={proj.backendGithub}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-hover
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs text-zinc-300 bg-white/5 border border-white/10 hover:text-white hover:border-white/25 transition-all"
+                >
+                  <GithubIcon className="w-3.5 h-3.5" />
+                  <span>Backend Source</span>
+                </a>
+              )}
             </div>
           </div>
         </div>

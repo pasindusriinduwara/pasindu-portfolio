@@ -15,6 +15,8 @@ import {
   STACK as DEFAULT_STACK,
   PROJECTS as DEFAULT_PROJECTS,
   EDUCATION as DEFAULT_EDUCATION,
+  CATEGORIZED_STACK,
+  CREDENTIALS,
 } from "@/data/portfolio";
 
 const fallbackData: PortfolioData = {
@@ -23,6 +25,8 @@ const fallbackData: PortfolioData = {
   stack: DEFAULT_STACK,
   projects: DEFAULT_PROJECTS,
   education: DEFAULT_EDUCATION,
+  categorizedStack: CATEGORIZED_STACK,
+  credentials: CREDENTIALS,
 };
 
 interface PortfolioContextType {

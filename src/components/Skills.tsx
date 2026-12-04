@@ -9,7 +9,7 @@ export default function Skills() {
 
   // Helper to get category items from categorizedStack with default fallback
   const getCategoryItems = (catId: string, defaultItems: string[]) => {
-    const cs = data.categorizedStack as Record<string, string[]> | undefined;
+    const cs = data.categorizedStack as unknown as Record<string, string[]> | undefined;
     if (cs && Array.isArray(cs[catId])) {
       return cs[catId];
     }
@@ -201,6 +201,19 @@ export default function Skills() {
               </div>
             );
           })}
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
+          {[{ id: "deployment", title: "DEPLOYMENT & CI" }, { id: "testing", title: "TESTING" }].map((category) => (
+            <div key={category.id} className="rounded-2xl p-6 bg-white/[0.02] border border-white/10">
+              <h3 className="font-mono text-xs font-bold tracking-wider text-indigo-300 mb-6">{category.title}</h3>
+              <div className="flex flex-wrap gap-2.5">
+                {getCategoryItems(category.id, []).map((tool) => (
+                  <span key={tool} className="px-4 py-2 rounded-xl bg-white/[0.04] border border-white/10 text-zinc-200 text-sm font-medium">{tool}</span>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
 
         {/* BOTTOM ROW: Spoken Languages Bar */}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PERSONAL_INFO } from "@/data/portfolio";
 import { Bricolage_Grotesque, DM_Sans, DM_Mono } from "next/font/google";
 import "./globals.css";
 import Cursor from "@/components/Cursor";
@@ -26,10 +27,9 @@ const dmMono = DM_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pasindusri.dev"),
-  title: "Pasindu Sri Induwara | Full-Stack Software Engineer & IT Undergraduate",
-  description:
-    "Portfolio of Pasindu Sri Induwara, IT undergraduate at University of Moratuwa specializing in full-stack web development (Next.js, Spring Boot), XRPL blockchain integrations, and IoT systems.",
+  metadataBase: new URL("https://pasindu-portfolio-gamma.vercel.app/"),
+  title: `${PERSONAL_INFO.name} | ${PERSONAL_INFO.title}`,
+  description: PERSONAL_INFO.tagline,
   keywords: [
     "Pasindu Sri",
     "Pasindu Sri Induwara",
@@ -39,23 +39,23 @@ export const metadata: Metadata = {
     "Spring Boot",
     "XRPL",
     "Web3",
-    "IoT",
+    "Backend Development",
+    "Java",
     "Sri Lanka Software Engineer",
   ],
-  authors: [{ name: "Pasindu Sri Induwara" }],
-  creator: "Pasindu Sri Induwara",
+  authors: [{ name: PERSONAL_INFO.name }],
+  creator: PERSONAL_INFO.name,
   openGraph: {
-    title: "Pasindu Sri Induwara | Full-Stack Software Engineer",
-    description:
-      "IT undergrad at University of Moratuwa building full-stack web apps, blockchain integrations, and IoT systems.",
-    url: "https://pasindusri.dev",
+    title: `${PERSONAL_INFO.name} | ${PERSONAL_INFO.title}`,
+    description: PERSONAL_INFO.tagline,
+    url: "https://pasindu-portfolio-gamma.vercel.app/",
     siteName: "Pasindu Sri Portfolio",
     images: [
       {
         url: "/images/profile.jpg",
         width: 800,
         height: 800,
-        alt: "Pasindu Sri Induwara",
+        alt: PERSONAL_INFO.name,
       },
     ],
     locale: "en_US",

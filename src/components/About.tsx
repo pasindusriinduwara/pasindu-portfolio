@@ -4,7 +4,7 @@ import { usePortfolio } from "@/context/PortfolioContext";
 import { GraduationCap, MapPin, Award, Languages, Handshake, Download } from "lucide-react";
 
 export default function About() {
-  const { personalInfo, education } = usePortfolio();
+  const { personalInfo, education, data } = usePortfolio();
 
   const primaryEdu = education[0]
     ? `${education[0].degree} · ${education[0].institution}, ${education[0].year}`
@@ -60,28 +60,26 @@ export default function About() {
               <p>
                 I am an Information Technology undergraduate at the{" "}
                 <span className="text-zinc-200 font-medium">University of Moratuwa</span>,
-                driven by real-world engineering rather than just theoretical coursework. I build
-                full-stack systems end-to-end — from database schema optimization and robust API
-                contracts to responsive, accessible client interfaces.
+                seeking a Software Engineering internship in backend or full-stack development.
+                I work with Java, Spring Boot, React, Next.js, and PostgreSQL to build
+                scalable, secure, and maintainable applications.
               </p>
-
               <p>
-                My projects bridge modern web technologies with emerging paradigms: from
-                decentralized applications leveraging the XRP Ledger for instant creator micropayments,
-                to scalable enterprise-grade LMS architectures powered by Spring Boot and PostgreSQL, to
-                embedded IoT environmental monitors designed in C.
+                My work includes a learning management system deployed on AWS EC2,
+                a courier pricing and booking backend, an XRPL recipe marketplace,
+                and a concurrent Java networking application. I enjoy designing RESTful APIs,
+                implementing authentication, and connecting responsive interfaces to reliable backend services.
               </p>
-
               <p>
-                I care deeply about software architecture, type-safety, clean code, and creating
-                developer and user experiences that leave a lasting impression.
+                I use automated unit, integration, and end-to-end tests to validate application behavior,
+                with practical experience in Docker Compose, Caddy HTTPS, and GitHub Actions CI.
               </p>
             </div>
 
             {/* Resume button */}
             <div className="mt-8 pt-6 border-t border-white/8 flex items-center gap-4">
               <a
-                href="/api/resume"
+                href={personalInfo.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-hover
@@ -90,7 +88,7 @@ export default function About() {
                 <Download className="w-3.5 h-3.5" />
                 <span>Download Official CV (PDF)</span>
               </a>
-              <span className="text-xs font-mono text-zinc-500">Updated for 2025/2026</span>
+              <span className="text-xs font-mono text-zinc-500">Latest internship CV</span>
             </div>
           </div>
 
@@ -114,6 +112,22 @@ export default function About() {
                 </div>
               </div>
             ))}
+
+            {data.credentials && data.credentials.length > 0 && (
+              <div className="p-5 rounded-xl bg-white/[0.02] border border-white/8">
+                <div className="font-mono text-xs uppercase tracking-widest text-zinc-500 mb-4">
+                  Training, achievements & activities
+                </div>
+                <div className="space-y-4">
+                  {data.credentials.map((credential) => (
+                    <div key={credential.title}>
+                      <div className="text-sm font-medium text-zinc-200">{credential.title}</div>
+                      <div className="text-xs text-zinc-400 mt-1">{credential.details}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Academic Background */}
             <div className="p-5 rounded-xl bg-white/[0.02] border border-white/8 mt-6">

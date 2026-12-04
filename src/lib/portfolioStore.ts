@@ -7,18 +7,14 @@ import {
   STACK as DEFAULT_STACK,
   PROJECTS as DEFAULT_PROJECTS,
   EDUCATION as DEFAULT_EDUCATION,
+  CATEGORIZED_STACK,
+  CREDENTIALS,
 } from "@/data/portfolio";
 
 const portfolioFilePath = path.join(process.cwd(), "src", "data", "portfolio.json");
 const configFilePath = path.join(process.cwd(), "src", "data", "admin_config.json");
 
-export const DEFAULT_CATEGORIZED_STACK = {
-  languages: ["Java", "TypeScript", "JavaScript", "C"],
-  frontend: ["React", "Next.js", "Tailwind CSS"],
-  backend: ["Node.js", "Express.js", "Spring Boot", "Spring Security"],
-  databases: ["PostgreSQL", "MySQL", "Supabase"],
-  tools: ["Git", "GitHub", "Cloudinary", "Web3Auth", "XRPL"],
-};
+export const DEFAULT_CATEGORIZED_STACK = CATEGORIZED_STACK;
 
 export function getDefaultPortfolioData(): PortfolioData {
   return {
@@ -28,6 +24,7 @@ export function getDefaultPortfolioData(): PortfolioData {
     categorizedStack: JSON.parse(JSON.stringify(DEFAULT_CATEGORIZED_STACK)),
     projects: JSON.parse(JSON.stringify(DEFAULT_PROJECTS)),
     education: JSON.parse(JSON.stringify(DEFAULT_EDUCATION)),
+    credentials: JSON.parse(JSON.stringify(CREDENTIALS || [])),
   };
 }
 
@@ -47,6 +44,7 @@ export function getPortfolioData(): PortfolioData {
       categorizedStack: parsed.categorizedStack || DEFAULT_CATEGORIZED_STACK,
       projects: Array.isArray(parsed.projects) ? parsed.projects : DEFAULT_PROJECTS,
       education: Array.isArray(parsed.education) ? parsed.education : DEFAULT_EDUCATION,
+      credentials: Array.isArray(parsed.credentials) ? parsed.credentials : CREDENTIALS,
     };
   } catch (error) {
     console.error("Error reading portfolio data:", error);

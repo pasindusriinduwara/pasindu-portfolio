@@ -17,8 +17,8 @@ export async function GET() {
   return new NextResponse(fileBuffer, {
     headers: {
       "Content-Type": "application/pdf",
-      "Content-Disposition": 'inline; filename="Pasindu_Sri_CV.pdf"',
-      "Cache-Control": "public, max-age=3600",
+      "Content-Disposition": 'inline; filename="K.P.S.I._Madhushan_CV_SE_Intern.pdf"',
+      "Cache-Control": "no-cache, must-revalidate",
     },
   });
 }

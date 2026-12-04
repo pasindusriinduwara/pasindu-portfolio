@@ -1,16 +1,16 @@
 {
   "personalInfo": {
-    "name": "Pasindu Sri Induwara",
+    "name": "Pasindu Sri Induwara Madhushan",
     "shortName": "Pasindu Sri",
-    "title": "Full-Stack Software Engineer & IT Undergraduate",
-    "tagline": "IT undergrad at University of Moratuwa building full-stack web apps, blockchain integrations, and IoT systems.",
+    "title": "IT Undergraduate | Backend & Full-Stack Development",
+    "tagline": "Information Technology undergraduate at the University of Moratuwa, building secure, maintainable backend and full-stack applications with Java, Spring Boot, React, Next.js, and PostgreSQL.",
     "location": "Colombo, Sri Lanka",
     "email": "ipasindusri@gmail.com",
-    "phone": "+94 726 642 993",
-    "linkedin": "https://linkedin.com/in/pasindusri",
-    "github": "https://github.com/pasindusri",
-    "internshipStatus": "Available for internship",
-    "achievement": "Full-Stack Web, XRPL Blockchain & IoT Systems",
+    "phone": "+94 70 471 8755",
+    "linkedin": "http://www.linkedin.com/in/pasindu-sri-induwara-madhushan-55b5b8337",
+    "github": "https://github.com/pasindusriinduwara",
+    "internshipStatus": "Seeking a Software Engineering internship",
+    "achievement": "Backend & Full-Stack Development",
     "languages": [
       "English",
       "Sinhala"
@@ -62,30 +62,41 @@
   ],
   "stack": [
     "Java",
-    "TypeScript",
     "JavaScript",
+    "TypeScript",
     "C",
     "React",
     "Next.js",
     "Tailwind CSS",
+    "Spring Boot",
     "Node.js",
     "Express.js",
-    "Spring Boot",
-    "Spring Security",
+    "Spring Security (JWT)",
+    "RESTful APIs",
     "PostgreSQL",
     "MySQL",
+    "Flyway",
     "Supabase",
     "Git",
     "GitHub",
     "Cloudinary",
+    "XRPL",
+    "Postman",
     "Web3Auth",
-    "XRPL"
+    "AWS EC2",
+    "Docker Compose",
+    "Caddy",
+    "GitHub Actions",
+    "JUnit 5",
+    "MockMvc",
+    "Testcontainers",
+    "Playwright"
   ],
   "categorizedStack": {
     "languages": [
       "Java",
-      "TypeScript",
       "JavaScript",
+      "TypeScript",
       "C"
     ],
     "frontend": [
@@ -94,117 +105,191 @@
       "Tailwind CSS"
     ],
     "backend": [
+      "Spring Boot",
       "Node.js",
       "Express.js",
-      "Spring Boot",
-      "Spring Security"
+      "Spring Security (JWT)",
+      "RESTful APIs"
     ],
     "databases": [
       "PostgreSQL",
       "MySQL",
+      "Flyway",
       "Supabase"
     ],
     "tools": [
       "Git",
       "GitHub",
       "Cloudinary",
-      "Web3Auth",
-      "XRPL"
+      "XRPL",
+      "Postman",
+      "Web3Auth"
+    ],
+    "deployment": [
+      "AWS EC2",
+      "Docker Compose",
+      "Caddy",
+      "GitHub Actions"
+    ],
+    "testing": [
+      "JUnit 5",
+      "MockMvc",
+      "Testcontainers",
+      "Playwright"
     ]
   },
   "projects": [
     {
       "id": 0,
-      "name": "RecipeChain",
-      "emoji": "⛓️",
-      "type": "Blockchain · AI",
-      "year": "2026",
-      "color": "#10b981",
-      "glow": "rgba(16,185,129,0.15)",
-      "summary": "Decentralised AI-powered recipe marketplace solving unfair creator compensation via XRPL micro-payments.",
+      "name": "ELearningLKA",
+      "emoji": "📚",
+      "type": "Full-Stack · Individual Project",
+      "year": "",
+      "color": "#818cf8",
+      "glow": "rgba(129,140,248,0.15)",
+      "summary": "An independently developed learning management system with student and teacher dashboards, enrollment approvals, recurring class schedules, and learning material management.",
       "tools": [
         "Next.js",
-        "Node.js",
-        "Supabase",
-        "XRPL",
-        "Web3Auth",
-        "TypeScript"
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Java",
+        "Spring Boot",
+        "Spring Security (JWT)",
+        "PostgreSQL",
+        "Flyway",
+        "Apache PDFBox",
+        "AWS EC2",
+        "Docker Compose",
+        "Caddy"
       ],
-      "github": "https://github.com/pasindusri/recipechain",
-      "live": "https://recipechain.app",
+      "github": "https://github.com/pasindusriinduwara/E-LearningLKA-frontend",
+      "backendGithub": "https://github.com/pasindusriinduwara/E-LearningLKA-backend",
+      "live": "http://elearninglka.duckdns.org/",
       "highlights": [
-        "Micro-tipping and recipe NFT monetization on the XRP Ledger",
-        "AI recipe generation and smart nutrition breakdown",
-        "Non-custodial user onboarding via Web3Auth social logins"
+        "RESTful APIs for timed quizzes, essay submissions, grading, result publication, and notifications.",
+        "PDF-to-quiz workflow with Apache PDFBox so teachers can extract, review, edit, and publish questions.",
+        "Deployed on AWS EC2 with Docker Compose, Caddy HTTPS, and persistent database and file storage.",
+        "Backend integration tests, frontend unit tests, and Playwright end-to-end tests supported by GitHub Actions CI."
       ]
     },
     {
       "id": 1,
-      "name": "ELearningLKA",
-      "emoji": "📚",
-      "type": "Full-Stack · LMS",
-      "year": "2026-current",
-      "color": "#818cf8",
-      "glow": "rgba(129,140,248,0.15)",
-      "summary": "Scalable LMS with Spring Boot microservices, JWT auth, Cloudinary media, and type-safe Next.js dashboards.",
+      "name": "SwiftDrop",
+      "emoji": "📦",
+      "type": "Full-Stack · Courier Management",
+      "year": "",
+      "color": "#f59e0b",
+      "glow": "rgba(245,158,11,0.15)",
+      "summary": "A courier management system with a Spring Boot pricing engine, parcel bookings, tracking, and customer access controls.",
       "tools": [
         "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Java",
         "Spring Boot",
         "PostgreSQL",
-        "JWT",
+        "AWS EC2",
         "Cloudinary",
-        "Java"
+        "JUnit",
+        "MockMvc",
+        "Testcontainers"
       ],
-      "github": "https://github.com/pasindusri/elearninglka",
-      "live": "https://elearninglka.com",
+      "github": "https://github.com/SwiftDrop-Project/swiftdrop-frontend",
+      "backendGithub": "https://github.com/SwiftDrop-Project/swiftdrop-backend",
       "highlights": [
-        "Spring Boot backend with stateless JWT role-based security",
-        "Cloudinary integration for video lessons and course material delivery",
-        "Dynamic student progress tracking and automated quiz grading"
+        "Pricing engine calculates delivery fees from parcel weight, dimensions, distance, vehicle capacity, and versioned rate cards.",
+        "REST APIs and database migrations for bookings, tracking-number generation, status transitions, and authorization.",
+        "Transactional outbox storage for parcel status events and persisted payment-method selection.",
+        "Unit and integration tests verify pricing rules, booking validation, access controls, and database persistence."
       ]
     },
     {
       "id": 2,
-      "name": "AirSense",
-      "emoji": "🌬️",
-      "type": "IoT · Hardware",
-      "year": "2025",
-      "color": "#f59e0b",
-      "glow": "rgba(245,158,11,0.15)",
-      "summary": "ESP32-based CO₂ monitor with audio alerts via DFPlayer Mini, Wi-Fi status, and custom enclosure.",
+      "name": "RecipeChain",
+      "emoji": "🔗",
+      "type": "Blockchain · AI · Team Project",
+      "year": "",
+      "color": "#10b981",
+      "glow": "rgba(16,185,129,0.15)",
+      "summary": "An AI-powered, blockchain-based recipe marketplace enabling secure micro-payments for culinary creators. Mentored by Geveo Australasia.",
       "tools": [
-        "ESP32",
-        "C",
-        "MH-Z19C",
-        "DFPlayer Mini"
+        "Next.js",
+        "TypeScript",
+        "Node.js",
+        "Supabase",
+        "PostgreSQL",
+        "XRPL",
+        "Web3Auth"
       ],
-      "github": "https://github.com/pasindusri/airsense-iot",
-      "live": "https://innoviot.sliit.lk",
+      "github": "https://github.com/Byte-Crunchers-UoM/RecipeChain---Frontend",
+      "backendGithub": "https://github.com/Byte-Crunchers-UoM/recipechain-backend",
+      "live": "https://recipe-chain-frontend.vercel.app/",
       "highlights": [
-        "Precision NDIR CO₂ gas detection calibrated in C firmware",
-        "Real-time audio warning triggers with voice feedback",
-        "Standalone embedded hardware system with custom enclosure"
+        "Developed the core recipe marketplace and secure payment processing with Web3Auth and XRPL.",
+        "Built backend filtering APIs and type-safe Next.js UI components.",
+        "Integrated AI-driven recipe recommendations and content analysis to improve recipe discovery and creator visibility."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "QueueLess",
+      "emoji": "🎟️",
+      "type": "Java · Networking · Team Project",
+      "year": "",
+      "color": "#22d3ee",
+      "glow": "rgba(34,211,238,0.15)",
+      "summary": "A client-server virtual queue system for obtaining tokens, checking queue positions, and viewing estimated waiting times.",
+      "tools": [
+        "Java 21",
+        "Java NIO",
+        "TCP/IP",
+        "UDP Broadcast",
+        "JSON",
+        "Maven",
+        "JUnit 5"
+      ],
+      "github": "https://github.com/Gajanthan23/QueueLess",
+      "highlights": [
+        "Multiple service queues with FIFO token processing and staff operations to call, serve, or skip customers.",
+        "Concurrent TCP client connections using Java NIO and automatic server discovery using UDP broadcast.",
+        "JSON request-response protocol with automated unit and integration tests for queue operations and network communication."
       ]
     }
   ],
   "education": [
     {
       "institution": "University of Moratuwa",
-      "degree": "BSc IT (Hons)",
+      "degree": "BSc (Hons) in Information Technology",
       "year": "2024–Present",
       "details": "Faculty of Information Technology"
     },
     {
       "institution": "Ananda College, Colombo 10",
-      "degree": "GCE A/L — Physical Science",
+      "degree": "GCE Advanced Level",
       "year": "2022/23",
-      "details": "Z-Score: 1.8063"
+      "details": "Results: ABB · Z-score: 1.8063"
     },
     {
-      "institution": "Kotapola National School",
-      "degree": "GCE O/L",
+      "institution": "M/R Kotapola National School",
+      "degree": "GCE Ordinary Level",
       "year": "2019",
-      "details": "6 As"
+      "details": "6 A passes"
+    }
+  ],
+  "credentials": [
+    {
+      "title": "AWS Cloud Practitioner Essentials",
+      "details": "AWS Training & Certification · September 2026"
+    },
+    {
+      "title": "InnovIOT 2025 Finalist",
+      "details": "SLIIT · Finalist certification"
+    },
+    {
+      "title": "School Cricket",
+      "details": "Under-15 cricket team, Kotapola National School · 2018 season"
     }
   ]
 }
